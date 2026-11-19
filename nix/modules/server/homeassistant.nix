@@ -19,7 +19,7 @@
   systemd.tmpfiles.rules = [
     "d /data/system/state/hass 0750 hass hass -"
   ];
-  systemd.services.home-assistant.unitConfig.RequiresMountsfor = "/data";
+  systemd.services.home-assistant.unitConfig.RequiresMountsFor = "/data";
 
   users.users.serbinjulius.extraGroups = [ "hass" ];
 
