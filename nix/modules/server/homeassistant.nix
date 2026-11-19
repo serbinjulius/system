@@ -23,6 +23,8 @@
 
   users.users.serbinjulius.extraGroups = [ "hass" ];
 
+  networking.firewall.allowedTCPPorts = [ 8123 ];
+
   # sops
   sops.secrets.ha_latitude = { };
   sops.secrets.ha_longitude = { };
