@@ -7,6 +7,7 @@
     ../../modules/vpn.nix
     ../../modules/server/minecraft.nix
     ../../modules/server/homeassistant.nix
+    ../../modules/server/incus.nix
   ];
 
   networking.hostName = "server";
