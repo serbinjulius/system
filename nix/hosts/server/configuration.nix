@@ -7,6 +7,7 @@
     ../../modules/vpn.nix
     ../../modules/server/minecraft.nix
     ../../modules/server/homeassistant.nix
+    ../../modules/server/calibre.nix
     ../../modules/server/incus.nix
   ];
 
