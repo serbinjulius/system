@@ -27,6 +27,8 @@
   };
   users.groups.serbinjulius = {};
 
+  time.timeZone = "Asia/Kolkata";
+
   programs.zsh.enable = true;
 
   nixpkgs.config.allowUnfree = true;
