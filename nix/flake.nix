@@ -32,6 +32,7 @@
 	      ./home/modules/emacs.nix
 	      ./home/modules/zsh.nix
 	      ./home/modules/starship.nix
+	      ./home/modules/hledger.nix
 	    ];
 	  };
 	}
