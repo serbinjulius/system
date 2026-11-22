@@ -47,7 +47,10 @@
 
 ;; startup buffer
 (setq initial-scratch-message nil)
-(setq initial-buffer-choice #'my/vterm-new)
+(add-hook 'server-after-make-frame-hook
+	  (lambda()
+	    (when (display-graphic-p)
+	      (my/vterm-new))))
 
 ;; theme
 (use-package doom-themes
