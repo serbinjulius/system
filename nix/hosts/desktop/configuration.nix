@@ -49,4 +49,11 @@
     ];
   };
 
+  stylix = {
+    enable = true;
+    enableReleaseChecks = false;
+    image = ../../../configs/sway/wallpaper.jpg;
+    polarity = "dark";
+  };
+
 }
