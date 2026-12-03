@@ -54,6 +54,16 @@
     enableReleaseChecks = false;
     image = ../../../configs/sway/wallpaper.jpg;
     polarity = "dark";
+    fonts = {
+      monospace = {
+        package = pkgs.nerd-fonts.jetbrains-mono;
+        name = "JetBrainsMono Nerd Font";
+      };
+      sizes = {
+        terminal = 11;
+        applications = 11;
+      };
+    };
   };
 
 }
