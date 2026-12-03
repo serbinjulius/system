@@ -4,6 +4,7 @@
 
   imports = [
     ../modules/sway.nix
+    ../modules/alacritty.nix
     ../modules/qutebrowser.nix
     ../modules/emacs.nix
     ../modules/zsh.nix
@@ -13,7 +14,6 @@
   ];
 
   home.packages = with pkgs; [
-    kitty
     git
     curl
     wget
@@ -30,9 +30,6 @@
     musescore
     webcord
   ];
-
-  home.file.".config/kitty".source = ../../../configs/kitty;
-  home.file.".config/colors".source = ../../../configs/colors;
 
   home.file.".ssh/config".source = ../../../configs/ssh/config;
 }
