@@ -18,7 +18,7 @@
     freecad
     zathura
     musescore
-    vesktop
+    webcord
   ];
 
   home.file.".config/kitty".source = ../../../configs/kitty;
