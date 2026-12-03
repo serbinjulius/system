@@ -2,6 +2,16 @@
 {
   home.stateVersion = "26.05";
 
+  imports = [
+    ../modules/sway.nix
+    ../modules/qutebrowser.nix
+    ../modules/emacs.nix
+    ../modules/zsh.nix
+    ../modules/starship.nix
+    ../modules/hledger.nix
+    ../modules/timew.nix
+  ];
+
   home.packages = with pkgs; [
     kitty
     git

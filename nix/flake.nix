@@ -27,13 +27,6 @@
 	  home-manager.users.serbinjulius = {
 	    imports = [
 	      ./home/users/serbinjulius.nix
-	      ./home/modules/sway.nix
-	      ./home/modules/qutebrowser.nix
-	      ./home/modules/emacs.nix
-	      ./home/modules/zsh.nix
-	      ./home/modules/starship.nix
-	      ./home/modules/hledger.nix
-	      ./home/modules/timew.nix
 	    ];
 	  };
 	}
