@@ -26,7 +26,7 @@
 	  home-manager.useUserPackages = true;
 	  home-manager.users.serbinjulius = {
 	    imports = [
-	      ./home/serbinjulius-desktop.nix
+	      ./home/users/serbinjulius.nix
 	      ./home/modules/sway.nix
 	      ./home/modules/qutebrowser.nix
 	      ./home/modules/emacs.nix

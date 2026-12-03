@@ -21,8 +21,8 @@
     vesktop
   ];
 
-  home.file.".config/kitty".source = ../../configs/kitty;
-  home.file.".config/colors".source = ../../configs/colors;
+  home.file.".config/kitty".source = ../../../configs/kitty;
+  home.file.".config/colors".source = ../../../configs/colors;
 
-  home.file.".ssh/config".source = ../../configs/ssh/config;
+  home.file.".ssh/config".source = ../../../configs/ssh/config;
 }
