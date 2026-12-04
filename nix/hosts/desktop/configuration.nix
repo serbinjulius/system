@@ -9,6 +9,7 @@
     ../../modules/bluetooth.nix
     ../../modules/vpn.nix
     ../../modules/ssh.nix
+    ../../modules/tuigreet.nix
   ];
   
   networking.hostName = "desktop";
