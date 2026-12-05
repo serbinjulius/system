@@ -10,6 +10,7 @@
     ../../modules/vpn.nix
     ../../modules/ssh.nix
     ../../modules/tuigreet.nix
+    ../../modules/steam.nix
   ];
   
   networking.hostName = "desktop";
