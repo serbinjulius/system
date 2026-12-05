@@ -67,4 +67,21 @@
     };
   };
 
+  # graphics driver
+  services.xserver.videoDrivers = [ "modesetting" ];
+
+  hardware.graphics = {
+    enable = true;
+    enable32Bit = true;
+    extraPackages = with pkgs; [
+      intel-vaapi-driver
+    ];
+  };
+
+  environment.sessionVariables = {
+    LIBVA_DRIVER_NAME = "1965";
+  };
+
+  hardware.cpu.intel.updateMicrocode = true;
+
 }
