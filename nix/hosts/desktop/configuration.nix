@@ -24,7 +24,7 @@
   users.users.serbinjulius = {
     isNormalUser = true;
     group = "serbinjulius";
-    extraGroups = [ "wheel" ];
+    extraGroups = [ "wheel" "video" "render" ];
     shell = pkgs.zsh;
   };
   users.groups.serbinjulius = {};
@@ -80,7 +80,7 @@
   };
 
   environment.sessionVariables = {
-    LIBVA_DRIVER_NAME = "1965";
+    LIBVA_DRIVER_NAME = "i965";
   };
 
   hardware.cpu.intel.updateMicrocode = true;
