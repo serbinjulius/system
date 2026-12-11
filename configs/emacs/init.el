@@ -100,6 +100,14 @@
 ;; remove backup files
 (setq make-backup-files nil)
 
+;; variables
+(defvar my/vterm-cd-presets
+  '(("system" . "/data/system")
+    ("projects" . "/data/workspace/projects")
+    ("challenger" . "/data/workspace/projects/challenger")
+    ("tmp" . "/tmp")
+    ))
+
 ;; functions
 (defun my/vterm-new ()
   "open a new instance of vterm"
