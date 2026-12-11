@@ -49,5 +49,7 @@
       ];
     };
 
+    packages.x86_64-linux.navitui = nixpkgs.legacyPackages.x86_64-linux.callPackage ./pkgs/navitui.nix { };
+
   };
 }
