@@ -103,6 +103,7 @@
 ;; variables
 (defvar my/vterm-cd-presets
   '(("system" . "/data/system")
+    ("finance" . "/data/finance")
     ("projects" . "/data/workspace/projects")
     ("challenger" . "/data/workspace/projects/challenger")
     ("tmp" . "/tmp")
@@ -238,6 +239,7 @@
     "m" '(:ignore t :which-key "movement")
     "m c" #'my/vterm-cd
     "m s" (lambda () (interactive) (my/vterm-cd-preset "system"))
+    "m f" (lambda () (interactive) (my/vterm-cd-preset "finance"))
     "m p p" (lambda () (interactive) (my/vterm-cd-preset "projects"))
     "m p c" (lambda () (interactive) (my/vterm-cd-preset "challenger"))
     ))
