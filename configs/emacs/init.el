@@ -167,6 +167,7 @@
     "b k" 'my/kill-buffer
     "b c" 'kill-current-buffer
     "b d" 'kill-buffer-and-window
+    "b x" 'my/kill-all-buffers
     "b n" 'next-buffer
     "b p" 'previous-buffer
     "b r" 'rename-buffer
