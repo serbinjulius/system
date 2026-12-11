@@ -223,4 +223,12 @@
     "w h" 'evil-window-left
     "w j" 'evil-window-down
     "w k" 'evil-window-up
-    "w l" 'evil-window-right))
+    "w l" 'evil-window-right
+
+    ;; movement
+    "m" '(:ignore t :which-key "movement")
+    "m c" #'my/vterm-cd
+    "m s" (lambda () (interactive) (my/vterm-cd-preset "system"))
+    "m p p" (lambda () (interactive) (my/vterm-cd-preset "projects"))
+    "m p c" (lambda () (interactive) (my/vterm-cd-preset "challenger"))
+    ))
