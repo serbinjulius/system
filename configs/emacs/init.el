@@ -94,6 +94,9 @@
       (delq 'process-kill-buffer-query-function
 	    kill-buffer-query-functions))
 
+;; remove backup files
+(setq make-backup-files nil)
+
 ;; functions
 (defun my/vterm-new ()
   "open a new instance of vterm"
