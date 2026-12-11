@@ -124,6 +124,12 @@
 		 (mapcar #'buffer-name (buffer-list)))))
     (kill-buffer (completing-read "Kill buffer: " names nil t))))
 
+(defun my/kill-all-buffers ()
+  "kill all buffers and colapse windows."
+  (interactive)
+  (mapc 'kill-buffer (buffer-list))
+  (delete-other-windows))
+
 (defun my/vterm-cwd ()
   "get the directory of current vterm buffer"
   (let ((proc (get-buffer-process (current-buffer))))
