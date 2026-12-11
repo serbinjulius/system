@@ -26,6 +26,7 @@ python3Packages.buildPythonApplication rec {
     mpv
     textual-image
     ricekit
+    dbus-fast
   ];
 
   pythonRemoveDeps = [ "python-mpv" ];
