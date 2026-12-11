@@ -181,6 +181,14 @@
 	     default-directory)))
 	(call-interactively 'find-file)))
 
+(defun my/magit-here ()
+  "magit here in current vterm directory"
+  (interactive)
+  (let ((default-directory
+	 (or (and (derived-mode-p 'vterm-mode) (my/vterm-cwd))
+		  default-directory)))
+	(call-interactively 'magit)))
+
 
 ;; keybinding
 (use-package general
