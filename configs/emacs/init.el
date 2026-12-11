@@ -33,6 +33,9 @@
   (evil-collection-define-key 'normal 'dired-mode-map
     " " nil))
 
+;; magit
+(use-package magit :ensure t)
+
 ;; tramp
 (with-eval-after-load 'tramp
   (tramp-set-completion-function

@@ -5,6 +5,7 @@
 
     extraPackages = epkgs: [
       epkgs.vterm
+      epkgs.magit
     ];
   };
 
