@@ -222,6 +222,7 @@
     "o n" 'my/vterm-new
     "o v" 'my/vterm-split-right
     "o h" 'my/vterm-split-below
+    "o m" 'my/magit-here
 
     ;; windows
     "w" '(:ignore t :which-key "windows")
