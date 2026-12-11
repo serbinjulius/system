@@ -127,6 +127,29 @@
   (select-window (split-window-below))
   (my/vterm-new))
 
+(defun my/vterm-cd (dir)
+  (interactive
+   (list (let* ((choices (mapcar (lambda (pair)
+				   (format "%s -> %s" (car pair) (cdr pair)))
+				 my/vterm-cd-presets))
+		(picked (completing-read "vterm cd target: " choices nil nil)))
+	   (if (string-match " -> \\(.+\\)\\'" picked)
+	       (match-string 1 picked)
+	     picked))))
+  (unless (derived-mode-p 'vterm-mode)
+    (user-error "Current buffer is not a vterm buffer"))
+  (let ((expanded-dir (expand-file-name dir)))
+    (vterm-send-string (format "cd %s" (shell-quote-argument expanded-dir)) t)
+    (vterm-send-return))
+  (when-let* ((win (get-buffer-window (current-buffer))))
+    (select-window win)))
+
+(defun my/vterm-cd-preset (key)
+  (let ((dir (alist-get key my/vterm-cd-presets nil nil #'string=)))
+    (unless dir
+      (user-error "No vterm cd preset for key %S" key))
+    (my/vterm-cd dir)))
+
 (defun my/kill-buffer ()
   "kill-buffer with filtered buffers"
   (interactive)
