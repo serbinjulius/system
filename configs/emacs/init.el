@@ -90,6 +90,11 @@
 (setq switch-to-prev-buffer-skip-regexp
       "\\`\\*\\(scratch\\|Messages\\|Async-native-compile-log\\)\\*\\'")
 
+;; skip confirmation for buffers with running processes
+(setq kill-buffer-query-functions
+      (delq 'process-kill-buffer-query-function
+	    kill-buffer-query-functions))
+
 ;; functions
 (defun my/vterm-new ()
   "open a new instance of vterm"
